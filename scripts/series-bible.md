@@ -1,6 +1,6 @@
 # Mini Series Ramadan — Keluarga Nara
 
-Format: FB Reels 9:16, **60 detik/episode** (keputusan ernst 2026-12-22), teks besar terbakar di video (mayoritas nonton tanpa suara), hook 3 detik pertama, ending pertanyaan buat komentar + cliffhanger ringan ke episode berikutnya, framing akhir kembali ke kalender dapur supaya loop mulus.
+Format: FB Reels 9:16, **60 detik/episode** (keputusan ernst 2026-12-22), teks besar terbakar di video (mayoritas nonton tanpa suara), hook narator 5 detik pertama (POV Nara dewasa mengingat; keluarga tetap dialog di scene utama, lihat narrator-format.md), ending pertanyaan buat komentar + cliffhanger ringan ke episode berikutnya, framing akhir kembali ke kalender dapur supaya loop mulus.
 Target rilis: hitung mundur menuju perkiraan 1 Ramadan 1448 H, Senin 8 Februari 2027 (resmi menunggu sidang isbat).
 
 ## Keluarga (konsisten di semua episode)

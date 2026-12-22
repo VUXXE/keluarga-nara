@@ -1,6 +1,6 @@
 # KELUARGA NARA — Naskah Lengkap 47 Episode
 
-Format tiap episode: 60 detik, 9:16, FB Reels. Dialog ±90–110 kata (cukup untuk 1 menit dengan jeda visual).
+Format tiap episode: 60 detik, 9:16, FB Reels. POV NARATOR (Nara dewasa mengingat) + DIALOG keluarga tetap ngomong di scene utama — lihat narrator-format.md. Struktur: 0–5s narator hook, 5–45s dialog di bawah ini (pangkas seperlunya), 45–55s narator refleksi, 55–60s teks ending.
 Aturan tetap:
 - 0–3s HOOK: teks hitung mundur besar + aksi, bukan logo/intro.
 - Satu konflik kecil, satu momen hangat, satu stiker bintang di kalender dapur.

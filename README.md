@@ -8,6 +8,7 @@ Ep.1: 23 Des 2026 ("47 hari lagi") → Ep.47: 7 Feb 2027 (malam tarawih pertama)
 - `design/base-mesh/` — sheet base-mesh sebelumnya + `design/style-reference.png` referensi style
 - `rig/RIG-SPEC.md` — spec rig: <500 tris/karakter, 15 bones, rigid weights, tanpa weight painting
 - `scripts/scripts-47.md` — script dialog lengkap 47 episode
+- `scripts/narrator-format.md` — format POV narator (Nara dewasa) + dialog keluarga, line narator 47 episode
 - `scripts/series-bible.md` — bible series (karakter, motif, arc)
 - `scripts/episodes-47.md` — peta 47 episode
 
