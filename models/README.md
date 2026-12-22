@@ -1,4 +1,6 @@
-# Models — Keluarga Nara (rigged, ultra low-poly)
+# Models — Keluarga Nara
+
+> GLB hasil generate pertama dihapus atas permintaan ernst (2026-12-22) — kualitasnya belum cukup. Yang tersisa: generator + preview buat referensi.
 
 ![preview](preview.png)
 

@@ -6,7 +6,7 @@ Ep.1: 23 Des 2026 ("47 hari lagi") → Ep.47: 7 Feb 2027 (malam tarawih pertama)
 ## Isi repo
 - `design/rig-ready/` — character sheet terbaru: ultra low-poly rig-ready (T-pose, part terpisah, pivot joint, exploded view)
 - `design/base-mesh/` — sheet base-mesh sebelumnya + `design/style-reference.png` referensi style
-- `models/` — model 3D rigged siap import Blender (.glb per karakter + generator `build_models.py` + preview)
+- `models/` — generator model 3D `build_models.py` + preview (GLB pertama dihapus, belum final)
 - `rig/RIG-SPEC.md` — spec rig: <500 tris/karakter, 15 bones, rigid weights, tanpa weight painting
 - `scripts/scripts-47.md` — script dialog lengkap 47 episode
 - `scripts/narrator-format.md` — format POV narator (Nara dewasa) + dialog keluarga, line narator 47 episode
