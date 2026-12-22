@@ -128,7 +128,7 @@ Hard limits that shape the workflow:
 
 | Character | Voice | Delivery |
 |---|---|---|
-| Narrator (adult Nara) | Sulafat (Warm) | nostalgic, gentle |
+| Narrator (adult Nara) | Aoede (Breezy) | cheerful, bright, happily remembering (Sulafat sounded depressing — ernst 2026-12-22) |
 | Nara (7) | Leda (Youthful) | bright, curious, childlike |
 | Ibu Sari | Vindemiatrix (Gentle) | warm mother |
 | Ayah Bimo | Achird (Friendly) | warm, casual father |
@@ -167,3 +167,18 @@ episodes/epXX/
   vo/                  # batched hit WAVs + split lines + manifest
   epXX.mp4             # final, only after approval to keep/push
 ```
+
+## Standing rules from ernst (2026-12-22)
+
+- **No cliffhangers.** Every episode ends warm and closed — no teasing
+  future conflict, no next-episode teaser card. A gentle comment question
+  is allowed only if it does not tease; safer is a warm self-contained
+  closing line (e.g. "47 hari lagi menuju Ramadan 🌙").
+- **Tone: cheerful, hopeful, warm anticipation** — never depressing or
+  melancholic. This applies especially to VO delivery: bright, smiling,
+  upbeat Indonesian; narrator remembering happily. (Scene/3D look was
+  approved as-is; do not darken the grade for mood.)
+- **2-second lead-in silence** before the first spoken line of every
+  episode, so the opening is never cut off. Opening shot/countdown text
+  may show during the pause; total may run ~62s, do not compress speech.
+- Say **"janji"**, never "janji kelingking" (dialogue, narration, captions).

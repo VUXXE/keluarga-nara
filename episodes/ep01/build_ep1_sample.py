@@ -36,8 +36,8 @@ VO = [
     (13.8, 16.7, "nara"),      # Rumah yang bersih?
     (17.1, 18.0, "ibu"),       # Dan hati yang bersih.
     (21.6, 24.7, "ayah"),      # Tahun ini Ayah janji. Tarawih, kita bareng terus.
-    (25.1, 27.0, "nara"),      # Janji kelingking?
-    (27.4, 28.4, "ayah"),      # Janji kelingking.
+    (25.1, 27.0, "nara"),      # Janji?
+    (27.4, 28.4, "ayah"),      # Janji.
     (36.6, 39.0, "nara"),      # Aku juga mau siap-siap. (bisik)
     (45.0, 52.8, "narrator"),  # Waktu itu aku belum tahu...
 ]

@@ -22,12 +22,12 @@ NARA: "…rumah yang bersih?"
 IBU: "Dan hati yang bersih."
 [Ayah pulang, capek, taruh tas]
 AYAH: "Tahun ini Ayah janji. Tarawih, kita bareng terus."
-NARA: [angkat kelingking] "Janji kelingking?"
-AYAH: [kaitkan kelingking, senyum capek] "Janji kelingking."
+NARA: [angkat kelingking] "Janji?"
+AYAH: [kaitkan kelingking, senyum capek] "Janji."
 [Nara kocok celengan tabung, bunyinya pelan]
 NARA: [bisik] "Aku juga mau siap-siap."
 [Nara tempel stiker bintang pertama]
-TEKS ENDING: "Keluarga Nara mulai hitung mundur 🌙 Di rumah kalian, apa yang paling ditunggu? Besok Ep.2: Celengan Tabung"
+TEKS ENDING: "47 hari lagi menuju Ramadan 🌙 Keluarga Nara mulai hitung mundur"
 
 ### Ep.2 — Celengan Tabung (46 hari lagi)
 HOOK: [Nara balik celengan, cuma keluar 3 koin] TEKS: "46 hari lagi, celengannya segini…"
@@ -73,7 +73,7 @@ AYAH: [bisik, angkat Nara] "Maaf ya, Nak. Ayah telat lagi."
 NARA: [mata merem, bisik] "…stiker Ayah hari ini nggak ada."
 AYAH: [senyum sedih] "Iya. Ayah tahu."
 [Ayah pandang kalender, stiker hari ini kosong]
-TEKS ENDING: "Janji kelingking Ayah masih bisa dipercaya nggak? Besok Ep.6: Janji di Teras"
+TEKS ENDING: "Janji Ayah masih bisa dipercaya nggak? Besok Ep.6: Janji di Teras"
 
 ### Ep.6 — Janji di Teras (42 hari lagi)
 HOOK: [Pagi, Ayah sudah duduk di teras bawa dua gelas susu] TEKS: "42 hari lagi. Ayah bangun duluan?"
@@ -81,8 +81,8 @@ NARA: "Ayah nggak kerja?"
 AYAH: "Kerja. Tapi sebelum kerja, Ayah mau minta maaf."
 NARA: "Soal semalam?"
 AYAH: "Ayah nggak bisa janji nggak akan lembur. Tapi Ayah janji, Ramadan nanti Ayah usahakan pulang buat tarawih. Beneran usahakan."
-NARA: [angkat kelingking] "Janji kelingking lagi?"
-AYAH: "Janji kelingking lagi."
+NARA: [angkat kelingking] "Janji lagi?"
+AYAH: "Janji lagi."
 [Nara tempel stiker di kalender, lalu satu di dahi Ayah]
 TEKS ENDING: "Ayah dapat stiker lagi ⭐ Besok Ep.7: Doa Pertama"
 
@@ -304,7 +304,7 @@ AYAH: "Ayah dengar. Dan Ayah nggak mau Nara capek nunggu lagi."
 NARA: "Terus Ayah gimana?"
 AYAH: "Besok Ayah bicara sama atasan Ayah. Soal Ramadan."
 NARA: [angkat kelingking pelan]
-AYAH: [kaitkan] "Janji kelingking."
+AYAH: [kaitkan] "Janji."
 TEKS ENDING: "Kadang anak diam itu lebih nyesek ya? Besok Ep.25: Ayah Belajar Bilang Tidak"
 
 ### Ep.25 — Ayah Belajar Bilang Tidak (23 hari lagi)
@@ -396,7 +396,7 @@ HOOK: [Sarung Ayah robek di ujung, Nenek pegang jarum] TEKS: "16 hari lagi. Saru
 AYAH: "Bu, nggak usah dijahit, beli baru aja."
 NENEK: "Sarung ini Ayah pakai sejak pertama tarawih sama Ibu."
 IBU: [senyum] "Masih ingat aja, Bu."
-NARA: "Berarti sarung ini saksi janji kelingking?"
+NARA: "Berarti sarung ini saksi janji?"
 AYAH: [ketawa] "Saksi lama."
 [Nenek jahit, Nara pegang benang]
 NENEK: "Nah. Siap buat tarawih lagi."
@@ -448,7 +448,7 @@ IBU: "Jamnya sama. Perutnya yang protes."
 NARA: "Baru jam sepuluh…"
 NENEK: "Dulu Ayahmu jam sembilan sudah nangis."
 AYAH: "Bu, tolong."
-NARA: [tahan ketawa, tahan lapar] "Aku kuat sampai Zuhur. Janji kelingking sama diri sendiri."
+NARA: [tahan ketawa, tahan lapar] "Aku kuat sampai Zuhur. Janji sama diri sendiri."
 [Azan Zuhur jauh. Nara senyum lega]
 [Nara tempel stiker besar]
 TEKS ENDING: "Puasa pertama kalian umur berapa? Besok Ep.37: Godaan Es Teh"
@@ -552,7 +552,7 @@ TEKS ENDING: "Sudah minta maaf ke siapa aja menjelang Ramadan? Besok Ep.45: Mala
 ### Ep.45 — Malam yang Tenang (3 hari lagi)
 HOOK: [Ayah pulang tepat waktu, langit masih senja] TEKS: "3 hari lagi. Ayah pulang sore."
 NARA: "Ayah! Masih terang!"
-AYAH: "Janji kelingking, kan? Ayah tepati."
+AYAH: "Janji, kan? Ayah tepati."
 [Keluarga duduk bareng, baca doa, Nenek pimpin]
 NENEK: "Ya Allah, sampaikan kami ke Ramadan…"
 SEMUA: "Aamiin."
@@ -578,7 +578,7 @@ IBU: "Iya, Nak. Tamu istimewanya sudah datang."
 [Bu Ratna datang bawa kerupuk, Dimas melambai dari pagar]
 BU RATNA: "Nara, terima kasih sudah undang Ibu."
 NARA: "Kita tarawih bareng ya, Bu."
-AYAH: [gandeng tangan Nara] "Janji kelingking. Kita berangkat bareng."
+AYAH: [gandeng tangan Nara] "Janji. Kita berangkat bareng."
 [Keluarga jalan ke masjid, lentera menyala di belakang mereka]
 NARA: [menoleh ke kamera] "47 hari kita hitung mundur. Sekarang… Marhaban ya Ramadan."
 [Nara tempel stiker bintang terakhir — kalender penuh]

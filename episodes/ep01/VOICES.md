@@ -6,7 +6,7 @@ Batching rule (ernst): never per-line requests. Max 2 speakers per request
 
 | Character | Voice | Direction |
 |---|---|---|
-| Narrator (adult Nara remembering) | Sulafat (Warm) | nostalgic, gentle, soft storytelling |
+| Narrator (adult Nara remembering) | Aoede (Breezy) | cheerful bright, happily remembering (changed from Sulafat 2026-12-22, sounded depressing) |
 | Nara (7) | Leda (Youthful) | bright, curious, childlike, cheerful |
 | Ibu Sari | Vindemiatrix (Gentle) | warm mother, calm, loving |
 | Ayah Bimo | Achird (Friendly) | warm casual father, a bit tired but sincere |

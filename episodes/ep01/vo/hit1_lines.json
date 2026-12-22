@@ -1,32 +1,32 @@
 [
  {
   "speaker": "Nara",
-  "style": "bright curious 7-year-old Indonesian girl, cheerful",
+  "style": "anak perempuan Indonesia 7 tahun yang ceria banget dan penuh semangat, suara cerah sambil tersenyum, antusias menyambut Ramadan",
   "text": "Bu, kenapa sih semua orang nunggu Ramadan?"
  },
  {
   "speaker": "Ibu",
-  "style": "warm gentle Indonesian mother, calm and loving",
+  "style": "ibu Indonesia yang hangat dan ceria, bicara sambil tersenyum lebar, penuh semangat dan sayang",
   "text": "Karena Ramadan itu tamu istimewa. Kalau tamu istimewa mau datang, kita siapin apa?"
  },
  {
   "speaker": "Nara",
-  "style": "bright curious 7-year-old Indonesian girl, thinking aloud",
+  "style": "anak 7 tahun yang semangat menebak, ceria",
   "text": "Rumah yang bersih?"
  },
  {
   "speaker": "Ibu",
-  "style": "warm gentle Indonesian mother, soft smile in voice",
+  "style": "ibu tertawa kecil bahagia, suara cerah dan hangat",
   "text": "Dan hati yang bersih."
  },
  {
   "speaker": "Nara",
-  "style": "excited 7-year-old Indonesian girl",
-  "text": "Janji kelingking?"
+  "style": "anak 7 tahun super semangat dan gembira",
+  "text": "Janji?"
  },
  {
   "speaker": "Nara",
-  "style": "whispering softly to herself, determined",
+  "style": "berbisik ceria penuh semangat ke diri sendiri",
   "text": "Aku juga mau siap-siap."
  }
 ]

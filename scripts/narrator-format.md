@@ -22,19 +22,19 @@ Keuntungan produksi: lip-sync minim (mulut dot cukup gerak kecil pas dialog), vo
 
 ## Contoh Ep.1
 NARATOR: "47 hari sebelum Ramadan, aku mulai hitung mundur di kalender dapur Ibu."
-[dialog Ep.1: Nara–Ibu soal tamu istimewa, janji kelingking Ayah, celengan dikocok]
-NARATOR: "Waktu itu aku belum tahu, janji kelingking itu bakal diuji berkali-kali."
-TEKS: "Di rumah kalian, apa yang paling ditunggu? Besok Ep.2: Celengan Tabung"
+[dialog Ep.1: Nara–Ibu soal tamu istimewa, janji Ayah, celengan dikocok]
+NARATOR: "Dan dari hari itu, hitung mundur kami resmi dimulai."
+TEKS: "47 hari lagi menuju Ramadan 🌙 Keluarga Nara mulai hitung mundur"
 
 ## Line narator 47 episode
 Format: PEMBUKA / PENUTUP. Dialog tengah ambil dari scripts-47.md.
 
-1. Kalender di Dapur — "47 hari sebelum Ramadan, aku mulai hitung mundur di kalender dapur Ibu." / "Waktu itu aku belum tahu, janji kelingking Ayah bakal diuji berkali-kali."
+1. Kalender di Dapur — "47 hari sebelum Ramadan, aku mulai hitung mundur di kalender dapur Ibu." / "Dan dari hari itu, hitung mundur kami resmi dimulai."
 2. Celengan Tabung — "Celenganku isinya cuma tiga koin. Tapi niatku waktu itu besar sekali." / "Hari itu aku belajar, niat baik nggak harus langsung besar."
 3. Stiker Bintang — "Aku bikin aturan baru di rumah: satu kebaikan, satu stiker." / "Ternyata yang paling semangat ngumpulin stiker bukan aku. Tapi Ayah."
 4. Mukena Kecil — "Mukenaku kekecilan. Katanya, itu tandanya aku tumbuh." / "Mukena lama itu akhirnya pindah ke tangan yang lebih kecil."
 5. Ayah Lembur Lagi — "Malam itu aku nunggu Ayah sampai ketiduran di sofa." / "Stiker Ayah hari itu kosong. Dan Ayah tahu itu."
-6. Janji di Teras — "Besok paginya, Ayah bangun lebih dulu dari semua orang." / "Janji kelingking, ronde kedua."
+6. Janji di Teras — "Besok paginya, Ayah bangun lebih dulu dari semua orang." / "Janji, ronde kedua."
 7. Doa Pertama — "Doaku waktu itu panjang sekali, kayak daftar belanjaan." / "Tapi semua doa itu, ujungnya sama: sampaikan kami ke Ramadan."
 8. Maaf ke Dimas — "40 hari lagi, dan aku sudah berantem sama Dimas." / "Kata Ibu, yang minta maaf duluan, dia yang menang."
 9. Berbagi Bekal — "Bekal Dimas ketinggalan. Bekalku tinggal separuh." / "Separuh roti, rasanya ternyata lebih kenyang."
@@ -73,6 +73,6 @@ Format: PEMBUKA / PENUTUP. Dialog tengah ambil dari scripts-47.md.
 42. Hampir Menyerah — "6 hari lagi, dan aku hampir menyerah latihan puasa." / "Kata Nenek, yang hampir menyerah itu tandanya sudah dekat."
 43. Lima Hari Lagi — "Lima hari lagi. Rumah kami mulai bau kue dan bersih-bersih." / "Kalendernya hampir penuh. Hatiku juga."
 44. Maaf ke Semua — "Aku minta maaf ke semua orang. Termasuk ke Dimas, lagi." / "Ternyata minta maaf itu bikin dada terasa ringan."
-45. Malam yang Tenang — "Malam itu Ayah pulang cepat. Tanpa ditelepon kantor." / "Janji kelingking itu mulai kelihatan akan ditepati."
+45. Malam yang Tenang — "Malam itu Ayah pulang cepat. Tanpa ditelepon kantor." / "Janji itu mulai kelihatan akan ditepati."
 46. Dua Hari Lagi — "Dua hari lagi. Lentera teras dinyalakan lebih awal." / "Besok malam, kami tarawih pertama. Bareng-bareng."
-47. Malam Hilal — "Malam itu, hilal terlihat. Ramadan akhirnya datang." / "47 hari hitung mundur, dan janji kelingking Ayah ditepati. Marhaban ya Ramadan."
+47. Malam Hilal — "Malam itu, hilal terlihat. Ramadan akhirnya datang." / "47 hari hitung mundur, dan janji Ayah ditepati. Marhaban ya Ramadan."
