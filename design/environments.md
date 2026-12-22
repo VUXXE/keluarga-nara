@@ -11,16 +11,17 @@ tanpa tekstur foto, bevel tipis di edge, prop primitive.
 - **Kamera 9:16:** set dibangun 3 dinding (belakang + kiri + kanan),
   sisi kamera terbuka. Lebar set interior 4–5 m cukup — frame vertikal
   sempit, yang penting kedalaman dan tinggi (kalender, lentera, kubah).
-- **Palet rumah:** dinding cream hangat `#F3E9D2`, aksen teal `#14919B`,
-  kayu cokelat `#8A5A33`, dusty rose `#C97B84`, kuning bintang `#F2C230`.
-  Senja = teal gelap + cahaya lentera emas. Ini identitas visual seri.
+- **Palet rumah:** dinding cream hangat `#F3E9D2`, aksen sage muted, kayu cokelat `#8A5A33`,
+  terracotta clay, kuning bintang `#F2C230` (revisi ernst 2026-12-22: jangan
+  terlalu teal/pink — hangat natural, jute/linen/rattan). Senja = cokelat
+  hangat + cahaya lentera emas. Ini identitas visual seri.
 - **Lighting preset per set (4 varian, tinggal ganti):**
   1. Pagi — sun lembut dari jendela, putih hangat.
   2. Sore/senja — oranye rendah, bayangan panjang (default dapur & teras).
   3. Malam — biru teal gelap + point light lentera/lampu gantung emas.
   4. Subuh — biru pucat dingin, satu lampu hangat menyala (Ep.10, 39).
 - **Prop hero** (muncul berulang, model paling rapi): kalender dinding +
-  stiker bintang, celengan ayam tanah liat, lentera kertas, sajadah bintang,
+  stiker bintang, celengan tabung tanah liat, lentera kertas, sajadah bintang,
   mukena kecil, jam dinding, kulkas, bedug.
 - **Stiker kalender** = plane kecil kuning bentuk bintang, di-instance;
   jumlahnya nambah tiap episode (47 stiker di Ep.47). Simpan sebagai
@@ -44,7 +45,7 @@ Episode: 1, 2, 11, 13, 14, 18, 22, 23, 24, 28, 30, 33, 36, 39, 40, 42, 43, 46, 4
   surat Nara untuk Ramadan tertempel (Ep.14), kertas jadwal Ayah (Ep.22).
 - **Meja makan:** kayu, 4 kursi + 1 kursi tambahan (buat Bu Ratna, Ep.47
   payoff — kursi kelima selalu ada dari Ep.1 sebagai foreshadowing).
-  Di atas meja: celengan ayam (prop hero), piring kurma, gelas es buah.
+  Di atas meja: celengan tabung (prop hero), piring kurma, gelas es buah.
 - **Area masak:** counter L di dinding kiri, kompor 2 tungku, panci kolak
   (Ep.30), wajan, rak piring, toples kue kering (Ep.33), mesin jahit kecil
   di sudut (Ep.20 sajadah — bisa prop lepas, bukan permanen).

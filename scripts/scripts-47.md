@@ -24,12 +24,12 @@ IBU: "Dan hati yang bersih."
 AYAH: "Tahun ini Ayah janji. Tarawih, kita bareng terus."
 NARA: [angkat kelingking] "Janji kelingking?"
 AYAH: [kaitkan kelingking, senyum capek] "Janji kelingking."
-[Nara kocok celengan ayam, bunyinya pelan]
+[Nara kocok celengan tabung, bunyinya pelan]
 NARA: [bisik] "Aku juga mau siap-siap."
 [Nara tempel stiker bintang pertama]
-TEKS ENDING: "Keluarga Nara mulai hitung mundur 🌙 Di rumah kalian, apa yang paling ditunggu? Besok Ep.2: Celengan Ayam"
+TEKS ENDING: "Keluarga Nara mulai hitung mundur 🌙 Di rumah kalian, apa yang paling ditunggu? Besok Ep.2: Celengan Tabung"
 
-### Ep.2 — Celengan Ayam (46 hari lagi)
+### Ep.2 — Celengan Tabung (46 hari lagi)
 HOOK: [Nara balik celengan, cuma keluar 3 koin] TEKS: "46 hari lagi, celengannya segini…"
 NARA: "Bu, ini cukup buat beli takjil untuk Bu Ratna?"
 IBU: "Belum. Tapi niat baik nggak harus langsung besar."

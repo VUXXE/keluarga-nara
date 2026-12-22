@@ -28,7 +28,7 @@ Gaya visual usulan: animasi 3D hangat sinematik (karakter konsisten antar-episod
 - 10–18s: Ibu berhenti, tersenyum. Ibu: "Karena Ramadan itu tamu istimewa, Nak. Kita siapin hati buat menyambutnya."
 - 18–26s: Ayah pulang bawa belanjaan, capek, lihat kalender. Ayah: "Tahun ini Ayah janji, tarawih kita bareng terus." Nara: "Janji ya, Yah?"
 - 26–34s: Montase kecil: Nara bantu Ibu cuci kurma, Ayah pasang lentera kertas di teras, langit senja teal-emas.
-- 34–42s: Nara ambil celengan ayamnya, dikocok — bunyinya pelan. Nara berbisik: "Aku juga mau siap-siap…" (setup Ep.2)
+- 34–42s: Nara ambil celengan tabungnya, dikocok — bunyinya pelan. Nara berbisik: "Aku juga mau siap-siap…" (setup Ep.2)
 - 42–52s: Keluarga makan malam sederhana, Ibu: "Mulai malam ini, kita hitung mundur bareng-bareng." Nara tempel stiker bintang pertama di kalender.
 - 52–60s ENDING + loop: Lentera teras menyala, kamera kembali ke close-up kalender yang sama seperti beat 1. Teks: "Keluarga Nara mulai hitung mundur 🌙 Persiapan apa yang paling kalian tunggu? Ep.2: Celengan Nara"
 

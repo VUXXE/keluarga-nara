@@ -24,13 +24,13 @@ Keuntungan produksi: lip-sync minim (mulut dot cukup gerak kecil pas dialog), vo
 NARATOR: "47 hari sebelum Ramadan, aku mulai hitung mundur di kalender dapur Ibu."
 [dialog Ep.1: Nara–Ibu soal tamu istimewa, janji kelingking Ayah, celengan dikocok]
 NARATOR: "Waktu itu aku belum tahu, janji kelingking itu bakal diuji berkali-kali."
-TEKS: "Di rumah kalian, apa yang paling ditunggu? Besok Ep.2: Celengan Ayam"
+TEKS: "Di rumah kalian, apa yang paling ditunggu? Besok Ep.2: Celengan Tabung"
 
 ## Line narator 47 episode
 Format: PEMBUKA / PENUTUP. Dialog tengah ambil dari scripts-47.md.
 
 1. Kalender di Dapur — "47 hari sebelum Ramadan, aku mulai hitung mundur di kalender dapur Ibu." / "Waktu itu aku belum tahu, janji kelingking Ayah bakal diuji berkali-kali."
-2. Celengan Ayam — "Celenganku isinya cuma tiga koin. Tapi niatku waktu itu besar sekali." / "Hari itu aku belajar, niat baik nggak harus langsung besar."
+2. Celengan Tabung — "Celenganku isinya cuma tiga koin. Tapi niatku waktu itu besar sekali." / "Hari itu aku belajar, niat baik nggak harus langsung besar."
 3. Stiker Bintang — "Aku bikin aturan baru di rumah: satu kebaikan, satu stiker." / "Ternyata yang paling semangat ngumpulin stiker bukan aku. Tapi Ayah."
 4. Mukena Kecil — "Mukenaku kekecilan. Katanya, itu tandanya aku tumbuh." / "Mukena lama itu akhirnya pindah ke tangan yang lebih kecil."
 5. Ayah Lembur Lagi — "Malam itu aku nunggu Ayah sampai ketiduran di sofa." / "Stiker Ayah hari itu kosong. Dan Ayah tahu itu."
@@ -68,7 +68,7 @@ Format: PEMBUKA / PENUTUP. Dialog tengah ambil dari scripts-47.md.
 37. Godaan Es Teh — "Es teh di warung itu godaan terberat minggu itu." / "Aku lewat aja. Sambil jalan cepat."
 38. Nara Marah — "Hari itu aku marah besar. Stikerku hari itu nggak ada." / "Kata Ibu, marah itu manusiawi. Yang penting, baikan lagi."
 39. Sahur Latihan — "Latihan sahur jam 3 pagi. Mataku setengah merem." / "Tapi nasi hangat buatan Ibu bikin semua terbayar."
-40. Celengan Dibuka — "Akhirnya celengan ayam itu dibuka." / "Isinya lebih banyak dari yang kuhitung. Jauh lebih banyak."
+40. Celengan Dibuka — "Akhirnya celengan tabung itu dibuka." / "Isinya lebih banyak dari yang kuhitung. Jauh lebih banyak."
 41. Belanja Takjil — "Kami belanja takjil pakai uang celenganku." / "Buat Bu Ratna, dan buat tetangga yang lain juga."
 42. Hampir Menyerah — "6 hari lagi, dan aku hampir menyerah latihan puasa." / "Kata Nenek, yang hampir menyerah itu tandanya sudah dekat."
 43. Lima Hari Lagi — "Lima hari lagi. Rumah kami mulai bau kue dan bersih-bersih." / "Kalendernya hampir penuh. Hatiku juga."

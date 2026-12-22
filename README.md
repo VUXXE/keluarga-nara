@@ -25,3 +25,18 @@ Ep.1: 23 Des 2026 ("47 hari lagi") → Ep.47: 7 Feb 2027 (malam tarawih pertama)
 
 Style: raw base-mesh ultra low-poly, flat color blocking, dot eyes, edge lines kelihatan.
 Emosi dari dialog + caption + gerak badan.
+
+## Environment (Blender, 9 set)
+Semua set ultra-low-poly, palet hangat natural (sage muted, terracotta, jute,
+linen, rattan, kayu), kamera 9:16. Tiap folder berisi script build
+(`build_<slug>.py`), file `.blend`, dan preview render.
+
+- `environments/kitchen/` — A1 Dapur + ruang makan, kalender raksasa, celengan tabung (`preview-dapur.png`)
+- `environments/living-room/` — A2 Ruang keluarga, sofa + album foto (`preview-living-room.png`)
+- `environments/prayer-corner/` — A3 Sudut salat + wudu, sajadah bintang + mukena (`preview-prayer-corner.png`)
+- `environments/bedroom/` — A4 Kamar Nara, selimut bintang + jam alarm (`preview-bedroom.png`)
+- `environments/porch-street/` — B Teras + jalan kampung, lentera kertas menyala; redress Bu Ratna/Dimas di collection `REDRESS_BU_RATNA` / `REDRESS_DIMAS` (hidden, toggle di outliner) (`preview-porch-street.png`)
+- `environments/school/` — C Sekolah, papan tulis + kotak bekal (`preview-school.png`)
+- `environments/warung/` — D1 Warung, etalase toples + rentengan sachet (`preview-warung.png`)
+- `environments/market/` — D2 Pasar pagi, 3 lapak kurma/pisang/sirup (`preview-market.png`)
+- `environments/mosque/` — E Masjid, kubah sage + menara; interior bedug di collection `MOSQUE_INTERIOR` (`preview-mosque.png`, `preview-mosque-interior.png`)

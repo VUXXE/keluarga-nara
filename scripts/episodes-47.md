@@ -4,12 +4,12 @@ Konsep: 1 episode/hari, 60 detik, 9:16, FB Reels.
 - Ep.1: Rabu 23 Desember 2026 — teks hook "47 hari lagi…"
 - Ep.47: Minggu 7 Februari 2027 — malam tarawih pertama, "Besok Ramadan 🌙"
 - 1 Ramadan 1448 H diperkirakan Senin 8 Februari 2027 (resmi menunggu sidang isbat; kalau geser sehari, Ep.47 tetap aman karena temanya malam menyambut).
-Benang merah: kalender dapur + stiker bintang Nara, celengan ayam, janji Ayah tarawih bareng, lentera teras.
+Benang merah: kalender dapur + stiker bintang Nara, celengan tabung, janji Ayah tarawih bareng, lentera teras.
 Karakter pendukung: Bu Ratna (tetangga), Dimas (teman Nara).
 
 ## Arc 1 — Kenalan & Niat (Ep.1–7, 23–29 Des)
 1. Kalender di Dapur — Nara lingkari 8 Februari, mulai hitung mundur.
-2. Celengan Ayam — Nara nabung buat takjil tetangga, isinya masih receh.
+2. Celengan Tabung — Nara nabung buat takjil tetangga, isinya masih receh.
 3. Stiker Bintang — Nara bikin aturan: satu kebaikan = satu stiker.
 4. Mukena Kecil — Nara nemu mukena lamanya yang sudah kekecilan.
 5. Ayah Lembur Lagi — Ayah pulang malam, Nara pura-pura tidur.
