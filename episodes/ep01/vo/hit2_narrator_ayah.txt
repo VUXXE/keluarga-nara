@@ -1,0 +1,8 @@
+Generate a two-speaker Indonesian scene for a warm family animation. Speak ONLY the lines after each speaker name, in order. Leave a clear silent pause of about one second between every line. Do not read these directions aloud.
+
+Voice direction: Narrator is an adult Indonesian woman warmly remembering her childhood, nostalgic and gentle, soft storytelling pace. Ayah is a warm, friendly Indonesian father, a little tired from work but sincere. Natural everyday Indonesian pronunciation.
+
+Narrator: Empat puluh tujuh hari sebelum Ramadan, aku mulai hitung mundur di kalender dapur Ibu.
+Ayah: Tahun ini Ayah janji. Tarawih, kita bareng terus.
+Ayah: Janji kelingking.
+Narrator: Waktu itu aku belum tahu, janji kelingking Ayah bakal diuji berkali-kali.

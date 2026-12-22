@@ -1,0 +1,10 @@
+Generate a two-speaker Indonesian dialogue scene for a warm family animation. Speak ONLY the dialogue lines after each speaker name, in order. Leave a clear silent pause of about one second between every line. Do not read these directions aloud.
+
+Voice direction: Nara is a bright, curious 7-year-old Indonesian girl, cheerful and childlike. Ibu is her warm, gentle Indonesian mother, calm and loving. Natural everyday Indonesian pronunciation.
+
+Nara: Bu, kenapa sih semua orang nunggu Ramadan?
+Ibu: Karena Ramadan itu tamu istimewa. Kalau tamu istimewa mau datang, kita siapin apa?
+Nara: Rumah yang bersih?
+Ibu: Dan hati yang bersih.
+Nara: Janji kelingking?
+Nara: [whispering softly to herself] Aku juga mau siap-siap.
