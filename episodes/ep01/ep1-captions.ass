@@ -2,26 +2,140 @@
 ScriptType: v4.00+
 PlayResX: 720
 PlayResY: 1280
-WrapStyle: 0
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Narrator,Noto Sans,44,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,3,1,2,40,40,120,1
-Style: Dialogue,Noto Sans,46,&H0000E8FF,&H0000E8FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,3,1,2,40,40,120,1
-Style: BigHook,Noto Sans,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,2,8,30,30,180,1
-Style: Ending,Noto Sans,48,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,3,1,5,50,50,0,1
+Style: Narrator,Noto Sans,90,&H00FFFFFF,&H00FFFFFF,&H00192734,&H68121B26,-1,0,0,0,100,100,0,0,1,5,3,5,0,0,0,1
+Style: Dialogue,Noto Sans,90,&H006EE2FF,&H006EE2FF,&H00192734,&H68121B26,-1,0,0,0,100,100,0,0,1,5,3,5,0,0,0,1
+Style: Speaker,Noto Sans,44,&H00EBF7FF,&H00FFFFFF,&H00192734,&H68121B26,-1,0,0,0,100,100,3,0,1,3,1,5,0,0,0,1
+Style: BigHook,Noto Serif,105,&H00EBF7FF,&H00FFFFFF,&H001B2B35,&H72111E2A,-1,0,0,0,100,100,0,0,1,5,4,5,0,0,0,1
+Style: Ending,Noto Sans,50,&H00F0F9FF,&H00FFFFFF,&H00192734,&H68121B26,-1,0,0,0,100,100,0,0,1,3,2,5,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:01.80,0:00:06.80,BigHook,,0,0,0,,47 hari lagi…
-Dialogue: 0,0:00:02.00,0:00:07.90,Narrator,,0,0,0,,47 hari sebelum Ramadan, aku mulai hitung\Nmundur di kalender dapur Ibu.
-Dialogue: 0,0:00:08.60,0:00:11.60,Dialogue,,0,0,0,,NARA: Bu, kenapa sih semua orang\Nnunggu Ramadan?
-Dialogue: 0,0:00:11.80,0:00:17.50,Dialogue,,0,0,0,,IBU: Karena Ramadan itu tamu istimewa.\NKalau tamu istimewa mau datang,\Nkita siapin apa?
-Dialogue: 0,0:00:17.80,0:00:18.80,Dialogue,,0,0,0,,NARA: …rumah yang bersih?
-Dialogue: 0,0:00:19.10,0:00:20.50,Dialogue,,0,0,0,,IBU: Dan hati yang bersih.
-Dialogue: 0,0:00:23.20,0:00:27.50,Dialogue,,0,0,0,,AYAH: Tahun ini Ayah janji.\NTarawih, kita bareng terus.
-Dialogue: 0,0:00:27.80,0:00:28.70,Dialogue,,0,0,0,,NARA: Janji?
-Dialogue: 0,0:00:29.00,0:00:30.00,Dialogue,,0,0,0,,AYAH: Janji.
-Dialogue: 0,0:00:38.20,0:00:39.80,Dialogue,,0,0,0,,NARA: Aku juga mau siap-siap.
-Dialogue: 0,0:00:46.60,0:00:50.60,Narrator,,0,0,0,,Dan dari hari itu, hitung mundur\Nkami resmi dimulai.
-Dialogue: 0,0:00:52.10,0:01:01.60,Ending,,0,0,0,,47 hari lagi menuju Ramadan\NKeluarga Nara mulai hitung mundur
+Dialogue: 0,0:00:00.10,0:00:02.00,BigHook,,0,0,0,,{\pos(360,204)\fad(150,100)}{\1c&H6EE2FF&}47{\1c&HEBF7FF&} hari lagi…
+Dialogue: 0,0:00:02.00,0:00:02.80,Narrator,Narrator,0,0,0,,{\pos(360,996)}47
+Dialogue: 0,0:00:02.80,0:00:03.00,Narrator,Narrator,0,0,0,,{\pos(360,996)}hari
+Dialogue: 0,0:00:03.00,0:00:03.27,Narrator,Narrator,0,0,0,,{\pos(360,996)}sebelum
+Dialogue: 0,0:00:03.27,0:00:04.36,Narrator,Narrator,0,0,0,,{\pos(360,996)}Ramadan,
+Dialogue: 0,0:00:04.36,0:00:04.58,Narrator,Narrator,0,0,0,,{\pos(360,996)}aku
+Dialogue: 0,0:00:04.58,0:00:04.80,Narrator,Narrator,0,0,0,,{\pos(360,996)}mulai
+Dialogue: 0,0:00:04.80,0:00:05.08,Narrator,Narrator,0,0,0,,{\pos(360,996)}hitung
+Dialogue: 0,0:00:05.08,0:00:05.50,Narrator,Narrator,0,0,0,,{\pos(360,996)}mundur
+Dialogue: 0,0:00:05.50,0:00:05.65,Narrator,Narrator,0,0,0,,{\pos(360,996)}di
+Dialogue: 0,0:00:05.65,0:00:05.90,Narrator,Narrator,0,0,0,,{\pos(360,996)}kalender
+Dialogue: 0,0:00:05.90,0:00:06.28,Narrator,Narrator,0,0,0,,{\pos(360,996)}dapur
+Dialogue: 0,0:00:06.28,0:00:06.77,Narrator,Narrator,0,0,0,,{\pos(360,996)}Ibu.
+Dialogue: 0,0:00:07.55,0:00:08.33,Dialogue,Nara,0,0,0,,{\pos(360,996)}Bu,
+Dialogue: 0,0:00:07.55,0:00:10.60,Speaker,Nara,0,0,0,,{\pos(360,924)\fad(50,50)}NARA
+Dialogue: 0,0:00:08.33,0:00:08.60,Dialogue,Nara,0,0,0,,{\pos(360,996)}kenapa
+Dialogue: 0,0:00:08.60,0:00:08.87,Dialogue,Nara,0,0,0,,{\pos(360,996)}sih
+Dialogue: 0,0:00:08.87,0:00:09.13,Dialogue,Nara,0,0,0,,{\pos(360,996)}semua
+Dialogue: 0,0:00:09.13,0:00:09.46,Dialogue,Nara,0,0,0,,{\pos(360,996)}orang
+Dialogue: 0,0:00:09.46,0:00:09.73,Dialogue,Nara,0,0,0,,{\pos(360,996)}nunggu
+Dialogue: 0,0:00:09.73,0:00:10.60,Dialogue,Nara,0,0,0,,{\pos(360,996)}Ramadan?
+Dialogue: 0,0:00:10.75,0:00:11.17,Dialogue,Ibu,0,0,0,,{\pos(360,996)}Karena
+Dialogue: 0,0:00:10.75,0:00:16.53,Speaker,Ibu,0,0,0,,{\pos(360,924)\fad(50,50)}IBU
+Dialogue: 0,0:00:11.17,0:00:11.79,Dialogue,Ibu,0,0,0,,{\pos(360,996)}Ramadan
+Dialogue: 0,0:00:11.79,0:00:12.10,Dialogue,Ibu,0,0,0,,{\pos(360,996)}itu
+Dialogue: 0,0:00:12.10,0:00:12.39,Dialogue,Ibu,0,0,0,,{\pos(360,996)}tamu
+Dialogue: 0,0:00:12.39,0:00:13.67,Dialogue,Ibu,0,0,0,,{\pos(360,996)}istimewa.
+Dialogue: 0,0:00:13.67,0:00:13.95,Dialogue,Ibu,0,0,0,,{\pos(360,996)}Kalau
+Dialogue: 0,0:00:13.95,0:00:14.17,Dialogue,Ibu,0,0,0,,{\pos(360,996)}tamu
+Dialogue: 0,0:00:14.17,0:00:14.59,Dialogue,Ibu,0,0,0,,{\pos(360,996)}istimewa
+Dialogue: 0,0:00:14.59,0:00:14.76,Dialogue,Ibu,0,0,0,,{\pos(360,996)}mau
+Dialogue: 0,0:00:14.76,0:00:15.57,Dialogue,Ibu,0,0,0,,{\pos(360,996)}datang,
+Dialogue: 0,0:00:15.57,0:00:15.76,Dialogue,Ibu,0,0,0,,{\pos(360,996)}kita
+Dialogue: 0,0:00:15.76,0:00:16.14,Dialogue,Ibu,0,0,0,,{\pos(360,996)}siapin
+Dialogue: 0,0:00:16.14,0:00:16.53,Dialogue,Ibu,0,0,0,,{\pos(360,996)}apa?
+Dialogue: 0,0:00:16.70,0:00:16.97,Dialogue,Nara,0,0,0,,{\pos(360,996)}…rumah
+Dialogue: 0,0:00:16.70,0:00:17.74,Speaker,Nara,0,0,0,,{\pos(360,924)\fad(50,50)}NARA
+Dialogue: 0,0:00:16.97,0:00:17.13,Dialogue,Nara,0,0,0,,{\pos(360,996)}yang
+Dialogue: 0,0:00:17.13,0:00:17.74,Dialogue,Nara,0,0,0,,{\pos(360,996)}bersih?
+Dialogue: 0,0:00:17.94,0:00:18.20,Dialogue,Ibu,0,0,0,,{\pos(360,996)}Dan
+Dialogue: 0,0:00:17.94,0:00:19.38,Speaker,Ibu,0,0,0,,{\pos(360,924)\fad(50,50)}IBU
+Dialogue: 0,0:00:18.20,0:00:18.56,Dialogue,Ibu,0,0,0,,{\pos(360,996)}hati
+Dialogue: 0,0:00:18.56,0:00:18.73,Dialogue,Ibu,0,0,0,,{\pos(360,996)}yang
+Dialogue: 0,0:00:18.73,0:00:19.38,Dialogue,Ibu,0,0,0,,{\pos(360,996)}bersih.
+Dialogue: 0,0:00:19.59,0:00:20.17,Dialogue,Nara,0,0,0,,{\pos(360,996)}Eh,
+Dialogue: 0,0:00:19.59,0:00:21.31,Speaker,Nara,0,0,0,,{\pos(360,924)\fad(50,50)}NARA
+Dialogue: 0,0:00:20.17,0:00:20.53,Dialogue,Nara,0,0,0,,{\pos(360,996)}Ayah
+Dialogue: 0,0:00:20.53,0:00:21.31,Dialogue,Nara,0,0,0,,{\pos(360,996)}pulang!
+Dialogue: 0,0:00:21.60,0:00:21.87,Dialogue,Ayah,0,0,0,,{\pos(360,996)}Tahun
+Dialogue: 0,0:00:21.60,0:00:26.08,Speaker,Ayah,0,0,0,,{\pos(360,924)\fad(50,50)}AYAH
+Dialogue: 0,0:00:21.87,0:00:22.73,Dialogue,Ayah,0,0,0,,{\pos(360,996)}ini
+Dialogue: 0,0:00:22.73,0:00:23.11,Dialogue,Ayah,0,0,0,,{\pos(360,996)}Ayah
+Dialogue: 0,0:00:23.11,0:00:24.21,Dialogue,Ayah,0,0,0,,{\pos(360,996)}janji.
+Dialogue: 0,0:00:24.21,0:00:25.05,Dialogue,Ayah,0,0,0,,{\pos(360,996)}Tarawih,
+Dialogue: 0,0:00:25.05,0:00:25.26,Dialogue,Ayah,0,0,0,,{\pos(360,996)}kita
+Dialogue: 0,0:00:25.26,0:00:25.56,Dialogue,Ayah,0,0,0,,{\pos(360,996)}bareng
+Dialogue: 0,0:00:25.56,0:00:26.08,Dialogue,Ayah,0,0,0,,{\pos(360,996)}terus.
+Dialogue: 0,0:00:26.20,0:00:26.95,Dialogue,Nara,0,0,0,,{\pos(360,996)}Janji?
+Dialogue: 0,0:00:26.20,0:00:26.95,Speaker,Nara,0,0,0,,{\pos(360,924)\fad(50,50)}NARA
+Dialogue: 0,0:00:27.40,0:00:28.19,Dialogue,Ayah,0,0,0,,{\pos(360,996)}Janji.
+Dialogue: 0,0:00:27.40,0:00:28.19,Speaker,Ayah,0,0,0,,{\pos(360,924)\fad(50,50)}AYAH
+Dialogue: 0,0:00:29.05,0:00:29.60,Dialogue,Nara,0,0,0,,{\pos(360,996)}Bu,
+Dialogue: 0,0:00:29.05,0:00:30.44,Speaker,Nara,0,0,0,,{\pos(360,924)\fad(50,50)}NARA
+Dialogue: 0,0:00:29.60,0:00:29.91,Dialogue,Nara,0,0,0,,{\pos(360,996)}coba
+Dialogue: 0,0:00:29.91,0:00:30.44,Dialogue,Nara,0,0,0,,{\pos(360,996)}dengerin!
+Dialogue: 0,0:00:30.88,0:00:31.30,Dialogue,Ibu,0,0,0,,{\pos(360,996)}Apa,
+Dialogue: 0,0:00:30.88,0:00:31.76,Speaker,Ibu,0,0,0,,{\pos(360,924)\fad(50,50)}IBU
+Dialogue: 0,0:00:31.30,0:00:31.76,Dialogue,Ibu,0,0,0,,{\pos(360,996)}Nak?
+Dialogue: 0,0:00:33.64,0:00:34.16,Dialogue,Nara,0,0,0,,{\pos(360,996)}Kok
+Dialogue: 0,0:00:33.64,0:00:35.18,Speaker,Nara,0,0,0,,{\pos(360,924)\fad(50,50)}NARA
+Dialogue: 0,0:00:34.16,0:00:34.57,Dialogue,Nara,0,0,0,,{\pos(360,996)}pelan
+Dialogue: 0,0:00:34.57,0:00:35.18,Dialogue,Nara,0,0,0,,{\pos(360,996)}banget?
+Dialogue: 0,0:00:35.44,0:00:35.79,Dialogue,Ibu,0,0,0,,{\pos(360,996)}Isinya
+Dialogue: 0,0:00:35.44,0:00:37.02,Speaker,Ibu,0,0,0,,{\pos(360,924)\fad(50,50)}IBU
+Dialogue: 0,0:00:35.79,0:00:36.03,Dialogue,Ibu,0,0,0,,{\pos(360,996)}baru
+Dialogue: 0,0:00:36.03,0:00:36.55,Dialogue,Ibu,0,0,0,,{\pos(360,996)}satu,
+Dialogue: 0,0:00:36.55,0:00:37.02,Dialogue,Ibu,0,0,0,,{\pos(360,996)}Nak.
+Dialogue: 0,0:00:37.22,0:00:37.41,Dialogue,Nara,0,0,0,,{\pos(360,996)}Aku
+Dialogue: 0,0:00:37.22,0:00:38.50,Speaker,Nara,0,0,0,,{\pos(360,924)\fad(50,50)}NARA
+Dialogue: 0,0:00:37.41,0:00:37.61,Dialogue,Nara,0,0,0,,{\pos(360,996)}juga
+Dialogue: 0,0:00:37.61,0:00:37.78,Dialogue,Nara,0,0,0,,{\pos(360,996)}mau
+Dialogue: 0,0:00:37.78,0:00:38.50,Dialogue,Nara,0,0,0,,{\pos(360,996)}siap-siap.
+Dialogue: 0,0:00:38.95,0:00:39.57,Dialogue,Nara,0,0,0,,{\pos(360,996)}Bu,
+Dialogue: 0,0:00:38.95,0:00:41.73,Speaker,Nara,0,0,0,,{\pos(360,924)\fad(50,50)}NARA
+Dialogue: 0,0:00:39.57,0:00:40.01,Dialogue,Nara,0,0,0,,{\pos(360,996)}satu
+Dialogue: 0,0:00:40.01,0:00:40.80,Dialogue,Nara,0,0,0,,{\pos(360,996)}koin,
+Dialogue: 0,0:00:40.80,0:00:41.10,Dialogue,Nara,0,0,0,,{\pos(360,996)}satu
+Dialogue: 0,0:00:41.10,0:00:41.73,Dialogue,Nara,0,0,0,,{\pos(360,996)}bintang?
+Dialogue: 0,0:00:41.94,0:00:42.30,Dialogue,Ibu,0,0,0,,{\pos(360,996)}Satu
+Dialogue: 0,0:00:41.94,0:00:44.80,Speaker,Ibu,0,0,0,,{\pos(360,924)\fad(50,50)}IBU
+Dialogue: 0,0:00:42.30,0:00:42.98,Dialogue,Ibu,0,0,0,,{\pos(360,996)}bintang
+Dialogue: 0,0:00:42.98,0:00:43.31,Dialogue,Ibu,0,0,0,,{\pos(360,996)}buat
+Dialogue: 0,0:00:43.31,0:00:43.61,Dialogue,Ibu,0,0,0,,{\pos(360,996)}satu
+Dialogue: 0,0:00:43.61,0:00:44.20,Dialogue,Ibu,0,0,0,,{\pos(360,996)}kebaikan,
+Dialogue: 0,0:00:44.20,0:00:44.80,Dialogue,Ibu,0,0,0,,{\pos(360,996)}Sayang.
+Dialogue: 0,0:00:45.03,0:00:45.24,Dialogue,Nara,0,0,0,,{\pos(360,996)}Kalau
+Dialogue: 0,0:00:45.03,0:00:46.88,Speaker,Nara,0,0,0,,{\pos(360,924)\fad(50,50)}NARA
+Dialogue: 0,0:00:45.24,0:00:45.52,Dialogue,Nara,0,0,0,,{\pos(360,996)}bantu
+Dialogue: 0,0:00:45.52,0:00:46.28,Dialogue,Nara,0,0,0,,{\pos(360,996)}Ibu,
+Dialogue: 0,0:00:46.28,0:00:46.54,Dialogue,Nara,0,0,0,,{\pos(360,996)}dapat
+Dialogue: 0,0:00:46.54,0:00:46.88,Dialogue,Nara,0,0,0,,{\pos(360,996)}juga?
+Dialogue: 0,0:00:47.19,0:00:47.48,Dialogue,Ibu,0,0,0,,{\pos(360,996)}Mau
+Dialogue: 0,0:00:47.19,0:00:48.67,Speaker,Ibu,0,0,0,,{\pos(360,924)\fad(50,50)}IBU
+Dialogue: 0,0:00:47.48,0:00:47.77,Dialogue,Ibu,0,0,0,,{\pos(360,996)}bantu
+Dialogue: 0,0:00:47.77,0:00:48.67,Dialogue,Ibu,0,0,0,,{\pos(360,996)}apa?
+Dialogue: 0,0:00:49.08,0:00:49.57,Dialogue,Nara,0,0,0,,{\pos(360,996)}Nyicipin
+Dialogue: 0,0:00:49.08,0:00:50.00,Speaker,Nara,0,0,0,,{\pos(360,924)\fad(50,50)}NARA
+Dialogue: 0,0:00:49.57,0:00:50.00,Dialogue,Nara,0,0,0,,{\pos(360,996)}kolak!
+Dialogue: 0,0:00:51.16,0:00:52.00,Dialogue,Ibu,0,0,0,,{\pos(360,996)}Boleh!
+Dialogue: 0,0:00:51.16,0:00:52.00,Speaker,Ibu,0,0,0,,{\pos(360,924)\fad(50,50)}IBU
+Dialogue: 0,0:00:52.69,0:00:52.87,Narrator,Narrator,0,0,0,,{\pos(360,996)}Dan
+Dialogue: 0,0:00:52.87,0:00:53.09,Narrator,Narrator,0,0,0,,{\pos(360,996)}dari
+Dialogue: 0,0:00:53.09,0:00:53.29,Narrator,Narrator,0,0,0,,{\pos(360,996)}hari
+Dialogue: 0,0:00:53.29,0:00:54.11,Narrator,Narrator,0,0,0,,{\pos(360,996)}itu,
+Dialogue: 0,0:00:54.11,0:00:54.37,Narrator,Narrator,0,0,0,,{\pos(360,996)}hitung
+Dialogue: 0,0:00:54.37,0:00:54.67,Narrator,Narrator,0,0,0,,{\pos(360,996)}mundur
+Dialogue: 0,0:00:54.67,0:00:55.04,Narrator,Narrator,0,0,0,,{\pos(360,996)}kami
+Dialogue: 0,0:00:55.04,0:00:55.75,Narrator,Narrator,0,0,0,,{\pos(360,996)}resmi
+Dialogue: 0,0:00:55.75,0:00:56.50,Narrator,Narrator,0,0,0,,{\pos(360,996)}dimulai.
+Dialogue: 0,0:00:56.65,0:01:00.00,BigHook,,0,0,0,,{\pos(360,154)\fs83\fad(240,240)}{\1c&H6EE2FF&}47 hari lagi
+Dialogue: 0,0:00:56.65,0:01:00.00,Ending,,0,0,0,,{\an7\pos(538,208)\fad(240,240)\1c&H6EE2FF&\p1}m 14 0 b -9 8 -3 43 21 43 b 31 43 39 37 42 30 b 20 39 4 19 14 0
+Dialogue: 0,0:00:56.65,0:01:00.00,Ending,,0,0,0,,{\pos(335,231)\fs61\fad(240,240)}menuju Ramadan
+Dialogue: 0,0:00:56.95,0:01:00.00,Ending,,0,0,0,,{\pos(360,959)\fs62\fad(220,240)}Keluarga Nara\Nmulai hitung mundur

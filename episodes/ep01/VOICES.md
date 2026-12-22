@@ -2,7 +2,8 @@
 
 Distinct voice per character, Indonesian delivery, reuse across all 47 episodes.
 Batching rule (ernst): never per-line requests. Max 2 speakers per request
-(multiSpeakerVoiceConfig), so Ep.1 = 2 API hits.
+using `multiSpeakerVoiceConfig`. Episode 1 uses two original batches
+and a third batch for the added Nara and Ibu dialogue.
 
 | Character | Voice | Direction |
 |---|---|---|
