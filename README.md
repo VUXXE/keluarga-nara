@@ -6,10 +6,10 @@ Ep.1: 23 Des 2026 ("47 hari lagi") → Ep.47: 7 Feb 2027 (malam tarawih pertama)
 ## Isi repo
 - `design/rig-ready/` — character sheet terbaru: ultra low-poly rig-ready (T-pose, part terpisah, pivot joint, exploded view)
 - `design/base-mesh/` — sheet base-mesh sebelumnya + `design/style-reference.png` referensi style
-- [Model 3D](models/README.md) — enam karakter dalam format Blender dan GLB, dengan rig, ekspresi, dan bentuk mulut untuk dialog
-- [Adegan Blender gabungan](models/blender/) — enam karakter dalam satu file, skrip pembuat model, dan pratinjau render
+- [Model 3D](models/README.md) — enam karakter dalam format Blender dan GLB, dengan kontrol jari, ekspresi, dan bentuk mulut untuk dialog
+- [Prototipe Blender gabungan](models/blender/) — versi awal enam karakter dalam satu file beserta skrip dan pratinjau render
 - `design/environments.md` — 9 environment / 5 master set, detail per set
-- `rig/RIG-SPEC.md` — spec rig: <500 tris/karakter, 15 bones, rigid weights, tanpa weight painting
+- [Spesifikasi rig](rig/RIG-SPEC.md) — 39 tulang deformasi, batas rotasi sendi, dan bobot kulit pada model low-poly
 - `scripts/scripts-47.md` — script dialog lengkap 47 episode
 - `scripts/narrator-format.md` — format POV narator (Nara dewasa) + dialog keluarga, line narator 47 episode
 - `scripts/series-bible.md` — bible series (karakter, motif, arc)
@@ -23,8 +23,8 @@ Ep.1: 23 Des 2026 ("47 hari lagi") → Ep.47: 7 Feb 2027 (malam tarawih pertama)
 - **Bu Ratna** — tetangga yang tinggal sendiri, kebaya mustard, sarong hijau sage
 - **Dimas** — teman Nara, kaos oranye lingkaran cream, sneakers merah
 
-Style: raw base-mesh ultra low-poly, flat color blocking, dot eyes, edge lines kelihatan.
-Emosi dari dialog + caption + gerak badan.
+Karakter bergaya low-poly dengan warna datar, garis tepi, dan mata bersegi.
+Ekspresi wajah, gerak bibir, dan gestur tangan mendukung dialog dan gerak tubuh.
 
 ## Environment (Blender, 9 set)
 Semua set ultra-low-poly, palet hangat natural (sage muted, terracotta, jute,
