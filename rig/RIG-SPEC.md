@@ -4,7 +4,7 @@ Goal: model seminimal mungkin biar rigging + animasi 47 episode cepat.
 Style: raw base mesh, flat color blocking, dot eyes, edge lines kelihatan.
 
 ## Budget
-- Target: **< 500 tris per karakter** (Nara/Ayah ~350, Ibu/Nenek ~300 karena dress/sarong cone)
+- Aktual (models/*.glb): Nara 424, Ibu 348, Ayah 460, Nenek 524 tris
 - Head: icosphere subdivision 1 (80 tris) — atau UV sphere 8x6 kalau mau lebih dikit
 - Torso: 1 tapered box (12 tris), hips nyatu torso (no spine bend, atau 1 spine bone opsional)
 - Arm: upper + forearm, masing-masing tapered box 6 sisi; hand = mitten box, **tanpa jari**
@@ -13,7 +13,7 @@ Style: raw base mesh, flat color blocking, dot eyes, edge lines kelihatan.
 - Hair/hijab/bun/glasses/star clip: chunk terpisah, parent ke head bone
 - Face: dot eyes + mouth line sebagai texture/plane kecil di head; ekspresi ganti texture (blink/sad/happy = swap material), bukan shape key
 
-## Rig (15 bones, sama untuk semua karakter)
+## Rig (19 bones incl. root + shoulder, sama untuk semua karakter)
 root → hips → spine → neck → head
 spine → shoulder.L/R → upper_arm.L/R → forearm.L/R → hand.L/R
 hips → thigh.L/R → shin.L/R → foot.L/R
