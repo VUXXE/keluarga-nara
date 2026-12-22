@@ -21,12 +21,23 @@ IBU: [berhenti masak] "Karena Ramadan itu tamu istimewa. Kalau tamu istimewa mau
 NARA: "…rumah yang bersih?"
 IBU: "Dan hati yang bersih."
 [Ayah pulang, capek, taruh tas]
+NARA: [menoleh, girang] "Eh, Ayah pulang!"
 AYAH: "Tahun ini Ayah janji. Tarawih, kita bareng terus."
 NARA: [angkat kelingking] "Janji?"
 AYAH: [kaitkan kelingking, senyum capek] "Janji."
-[Nara kocok celengan tabung, bunyinya pelan]
+NARA: [menoleh ke Ibu] "Bu, coba dengerin!"
+IBU: "Apa, Nak?"
+[Nara masukkan koin dan kocok celengan tabung, bunyinya pelan]
+NARA: [memiringkan kepala] "Kok pelan banget?"
+IBU: [menahan tawa] "Isinya baru satu, Nak."
 NARA: [bisik] "Aku juga mau siap-siap."
+NARA: [mengangkat stiker] "Bu, satu koin, satu bintang?"
 [Nara tempel stiker bintang pertama]
+IBU: "Satu bintang buat satu kebaikan, Sayang."
+NARA: [berbalik ke Ibu] "Kalau bantu Ibu, dapat juga?"
+IBU: [penasaran] "Mau bantu apa?"
+NARA: [tersenyum bangga] "Nyicipin kolak!"
+IBU: [tertawa kecil] "Boleh!"
 TEKS ENDING: "47 hari lagi menuju Ramadan 🌙 Keluarga Nara mulai hitung mundur"
 
 ### Ep.2 — Celengan Tabung (46 hari lagi)
