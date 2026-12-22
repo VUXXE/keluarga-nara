@@ -18,6 +18,8 @@ Ep.1: 23 Des 2026 ("47 hari lagi") → Ep.47: 7 Feb 2027 (malam tarawih pertama)
 - **Ibu Sari** (32) — hijab + dress dusty rose, apron cream
 - **Ayah Bimo** (35) — kacamata bulat, kemeja navy
 - **Nenek Lastri** (65) — kebaya ungu muda, sarong ungu tua
+- **Bu Ratna** — tetangga yang tinggal sendiri, kebaya mustard, sarong hijau sage
+- **Dimas** — teman Nara, kaos oranye lingkaran cream, sneakers merah
 
 Style: raw base-mesh ultra low-poly, flat color blocking, dot eyes, edge lines kelihatan.
 Emosi dari dialog + caption + gerak badan.
