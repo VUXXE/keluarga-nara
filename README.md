@@ -40,3 +40,9 @@ linen, rattan, kayu), kamera 9:16. Tiap folder berisi script build
 - `environments/warung/` — D1 Warung, etalase toples + rentengan sachet (`preview-warung.png`)
 - `environments/market/` — D2 Pasar pagi, 3 lapak kurma/pisang/sirup (`preview-market.png`)
 - `environments/mosque/` — E Masjid, kubah sage + menara; interior bedug di collection `MOSQUE_INTERIOR` (`preview-mosque.png`, `preview-mosque-interior.png`)
+
+## Production skill
+Cara produksi tiap episode (animasi Eevee cinematic, VO Gemini
+`gemini-3.8-flash-tts` batch 2-speaker per hit, casting suara per karakter,
+sinkron caption, QA checklist) ada di
+[`skills/keluarga-nara-production/SKILL.md`](skills/keluarga-nara-production/SKILL.md).
