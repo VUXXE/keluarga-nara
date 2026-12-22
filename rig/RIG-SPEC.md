@@ -1,41 +1,41 @@
-# Keluarga Nara — Rig-Ready Ultra Low Poly Spec
+# Rig Keluarga Nara
 
-Goal: model seminimal mungkin biar rigging + animasi 47 episode cepat.
-Style: raw base mesh, flat color blocking, dot eyes, edge lines kelihatan.
+Keenam karakter di [models/cast](../models/README.md) memakai hierarki tulang yang sama. Setiap karakter memiliki 754–811 segitiga. Dua tangan memakai 300 segitiga, termasuk telapak, ibu jari, dan keempat jari lainnya.
 
-## Budget
-- Aktual (models/*.glb): Nara 424, Ibu 348, Ayah 460, Nenek 524 tris
-- Head: icosphere subdivision 1 (80 tris) — atau UV sphere 8x6 kalau mau lebih dikit
-- Torso: 1 tapered box (12 tris), hips nyatu torso (no spine bend, atau 1 spine bone opsional)
-- Arm: upper + forearm, masing-masing tapered box 6 sisi; hand = mitten box, **tanpa jari**
-- Leg: thigh + shin tapered box; foot = box
-- Ibu/Nenek: dress/sarong = 1 cone 8 sisi, kaki cuma 2 box feet di bawah; jalan = bobbing + cone sway, nggak perlu leg rig
-- Hair/hijab/bun/glasses/star clip: chunk terpisah, parent ke head bone
-- Face: dot eyes + mouth line sebagai texture/plane kecil di head; ekspresi ganti texture (blink/sad/happy = swap material), bukan shape key
+## Tulang dan kontrol
 
-## Rig (19 bones incl. root + shoulder, sama untuk semua karakter)
-root → hips → spine → neck → head
-spine → shoulder.L/R → upper_arm.L/R → forearm.L/R → hand.L/R
-hips → thigh.L/R → shin.L/R → foot.L/R
+Blender menyimpan 50 tulang. Sebanyak 39 tulang ikut dalam skin GLB, termasuk `root`. Blender menggunakan 11 tulang tambahan untuk empat target IK, empat pengarah siku dan lutut, serta kontrol `Emosi`, `Mata`, dan `Bibir`.
 
-- Weight: **rigid 1.0 per part** (tiap part 100% ke 1 bone) — nggak perlu weight painting sama sekali
-- Parts boleh jadi object terpisah parent ke bone (paling gampang), atau join + vertex group rigid
-- Pivot tiap part di joint-nya (titik merah di sheet)
-- T-pose buat modeling, animasi dari pose netral A-pose ringan
-- Ibu/Nenek: thigh/shin/foot bones tetap ada tapi cuma foot yang gerak kecil di bawah cone
+| Bagian | Urutan tulang |
+|---|---|
+| Badan | root → hips → spine → neck → head |
+| Lengan | spine → shoulder → upper_arm → forearm → hand |
+| Jari | hand → Thumb.01 → Thumb.02, dengan pola yang sama untuk Index, Middle, Ring, dan Little |
+| Kaki | hips → thigh → shin → foot |
 
-## Proporsi (unit = tinggi kepala)
-- Nara: total ~3.5 kepala (anak 7th), head besar
-- Ibu/Ayah: ~4.5 kepala
-- Nenek: ~4 kepala, sedikit bungkuk (spine rotasi permanen ~10°)
+Akhiran `.L` dan `.R` mengikuti sisi kiri dan kanan karakter. Untuk menekuk telunjuk kiri, pilih `Index.01.L` di pangkal dan `Index.02.L` di ruas selanjutnya. Kedua kontrol berada di koleksi tulang **Jari**.
 
-## Warna (flat, no texture kecuali face)
-- Nara: teal #14919B torso + star kuning #F2C230, cream #F3E9D2 legs, hair hitam
-- Ibu Sari: dusty rose #C97B84 hijab+dress, apron cream
-- Ayah Bimo: navy #24365E torso, coklat #8A5A33 legs
-- Nenek Lastri: ungu muda #B79FD1 kebaya, sarong ungu tua #4B3570
+## Batas rotasi
 
-## Animasi 47 episode
-- Library pose reusable: idle sway, walk bob, wave, point, hug, sit, pray (tangan nyatu di dada), hold prop (parent prop ke hand bone)
-- Celengan/kalender/lentera: prop ultra low poly, parent ke hand / static
-- Render: Eevee, flat lighting / matcap, background dapur low poly terpisah
+Blender menggunakan **Limit Rotation** dalam ruang lokal dengan **Affect Transform** aktif. Angka pada tabel menunjukkan derajat dari pose istirahat. Nilai nol pada Y dan Z berarti kedua sumbu dikunci.
+
+| Sendi | X | Y | Z |
+|---|---:|---:|---:|
+| Pangkal ibu jari | −4 sampai 46 | 0 | 0 |
+| Ujung ibu jari | 0 sampai 52 | 0 | 0 |
+| Pangkal empat jari lain | −4 sampai 64 | 0 | 0 |
+| Ruas kedua empat jari lain | 0 sampai 78 | 0 | 0 |
+| Pergelangan tangan | ±52 | ±60 | ±42 |
+| Kepala | ±15 | ±45 | ±10 |
+| Leher | ±8 | ±12 | ±7 |
+| Pergelangan kaki | ±45 | ±30 | ±30 |
+
+Untuk memindahkan seluruh karakter, gunakan `root`. Tulang ini bebas berputar. Geser `hand_IK` dan `foot_IK` untuk mengarahkan anggota tubuh. Pergelangan tetap mengikuti batas lokal saat target IK diputar.
+
+Dalam GLB, 38 sendi menyimpan `extras.rotationLimitsDeg`. Untuk menerapkannya, ambil rotasi lokal relatif terhadap rotasi istirahat sendi, ubah ke sudut Euler XYZ sesuai konvensi Blender, lalu batasi setiap sumbu dengan `min` dan `max` dalam derajat. Gabungkan kembali hasilnya dengan rotasi istirahat. Simpan rotasi istirahat sebelum memulai animasi.
+
+## Deformasi dan ekspresi
+
+Bobot di siku, pergelangan, dan jari dibagi di antara tulang yang berdekatan. Hijab memakai bobot tulang tanpa simulasi kain dan bisa disembunyikan secara terpisah dari kepala. Saat membuat pose baru, periksa peralihan di antara keyframe, terutama tangan di dekat wajah dan lipatan kain di bahu. Batas rotasi sendi tidak mendeteksi benturan antarobjek.
+
+Mesh `Expressions` memuat 30 shape key di luar Basis. Untuk dialog, padukan satu ekspresi, satu pose mata, dan satu bentuk mulut. Gunakan perpindahan bobot antarbentuk mulut untuk membuat transisi suku kata. Lihat [panduan pose dan dialog](../models/README.md#pose-dan-dialog-di-blender).
