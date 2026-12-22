@@ -74,6 +74,24 @@ idle sway/breathing on everyone, blinks if expression system allows, and
 the episode's hero-prop beat (point at calendar, place star sticker, shake
 celengan tabung, raise pinky promise, hang lantern, etc.).
 
+### Expressions & lip-sync (use them — no stiff faces)
+
+Every cast character ships an `Expressions` shape-key set + actions:
+emotions (Senyum, Tertawa, Sedih, Marah, Kaget, Khawatir, Bingung, Lelah,
+Bangga, Cemberut), eyes (Blink.L/R, HappyEyes.L/R, LookLeft/Right/Up/Down),
+visemes (AA, I, U, E, O, MBP, FV, L, TDN, SZ, KG, CH), actions
+`Emosi • *`, `Mata • *`, `Bibir • *`, `Pose • *`.
+
+Per episode, mandatory:
+- Emotion changes per beat with eased transitions (no pops).
+- Natural blinks every ~2–4s per character, offset from each other.
+- Eye direction follows attention (calendar, current speaker, hero prop).
+- Lip-sync approximation while speaking: viseme shape keys synced to VO
+  line timing, syllable-ish rhythm, MBP closures, mouth rest when silent.
+  A frozen mouth while VO plays is a fail.
+- HappyEyes at warm beats. Verify faces visibly differ across extracted
+  QA frames.
+
 Headless note: Eevee in background Blender needs EGL. If `libEGL.so.1` is
 missing, install/extract mesa EGL libs (`libegl1`, `libgl1-mesa-dri`) or run
 under `xvfb-run` / EGL surfaceless. Verify one Eevee frame against the
